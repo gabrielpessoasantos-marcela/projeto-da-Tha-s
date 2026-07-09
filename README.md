@@ -1,43 +1,65 @@
-<header> 
-  <h1>Confere Aí</h1> 
-  <nav> 
-    <a href="#">Início</a> 
-  </nav> 
-</header> <main> 
-  <h2>Descubra a verdade passando o mouse</h2> 
-  <section> 
-    <article> 
-      <div> 
-        <div> 
-          <img src="https://static.nationalgeographicbrasil.com/files/styles/image_3200/public/mm1012723121410486.jpg?w=1900&h=2849" alt="Pinguim" class="cartao-imagem"> 
-          <p>Pinguins conseguem voar como pássaros!</p> 
-        </div> 
-        <div class="cartao-verso"> 
-          <img src="https://static.nationalgeographicbrasil.com/files/styles/image_3200/public/mm1012723121410486.jpg?w=1900&h=2849" alt="Pinguim" class="cartao-imagem"> 
-          <p>Pinguins não voam, mas são excelentes nadadores.</p> 
-        </div> 
-      </div> 
-    </article> 
-  </section> 
-</main> <footer> 
-  <p>Projeto feito por [Seu Nome]</p> 
-</footer> {
-box-sizing: border-box;
-margin: 0;
-padding: 0;
-}.cabecalho {
-padding: 15px 25px;
-}
+# Confere Aí
 
-.cartao {
-width: 260px;
-height: 200px;
-}
+Um projeto interativo onde você descobre a verdade passando o mouse sobre os cartões!
 
-.cartao-imagem {
-width: 100%;
-}* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+## 🎯 Sobre o Projeto
+
+"Confere Aí" é um jogo educativo com cartões que fazem flip quando você passa o mouse. Cada cartão apresenta uma afirmação falsa na frente e a verdade no verso.
+
+## 📋 Funcionalidades
+
+- ✨ Cartões com efeito flip 3D ao passar o mouse
+- 🖼️ Imagens ilustrativas dos tópicos
+- 🎨 Design responsivo e moderno
+- ♿ Acessibilidade com suporte a teclado (focus)
+
+## 🛠️ Tecnologias Utilizadas
+
+- **HTML5** - Estrutura semântica
+- **CSS3** - Estilos e animações 3D
+- **JavaScript** (quando necessário para interatividade adicional)
+
+## 📂 Estrutura do Projeto
+
+```
+projeto-da-Tha-s/
+├── index.html      # Arquivo principal HTML
+├── styles.css      # Estilos e animações
+└── README.md       # Este arquivo
+```
+
+## 🚀 Como Usar
+
+1. Clone o repositório
+2. Abra `index.html` no seu navegador
+3. Passe o mouse sobre os cartões para ver a resposta correta
+4. Use Tab e Enter para navegar com teclado
+
+## 🎨 Paleta de Cores
+
+- **Marrom Principal**: `#7e3e1c`
+- **Fundo**: `#f5f2f2`
+- **Texto**: `#fff` (branco)
+- **Hover**: `#ffe8d6`
+
+## ⌨️ Acessibilidade
+
+- Suporte completo para navegação por teclado
+- Estados `:focus`, `:hover` e `:active` implementados
+- Estrutura semântica HTML para leitores de tela
+
+## 📝 Exemplo de Cartão
+
+Cada cartão contém:
+- **Frente**: Uma afirmação (geralmente falsa ou curiosa)
+- **Verso**: A verdade sobre o tema
+
+**Exemplo atual**: Pinguins
+
+## 👤 Créditos
+
+Projeto feito com ❤️
+
+---
+
+*Última atualização: 2026*
